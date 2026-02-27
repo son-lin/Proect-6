@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'StratosSkyeng', sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Напиши свой CSS-код тут */
+.card {
+    width: 358px;
+    
+    padding: 30px;
+    border: 2px solid #363062;
+    border-radius: 16px;
+}
+.card__button {
+    border: 2px solid black;
+    border-radius: 25px;
+    background-color: #F99417;
+    padding: 9px 26px;
+    /* Это чтобы при наведении на кнопку курсор мыши менялся на руку */
+    cursor: pointer;
+}
+
+/* Эффект наведения курсора мыши на элемент с классом card__button */
+.card__button:hover {
+    /* Прозрачность всего элемента  - такое значение говорит браузеру показывать только 70% элемента по прозрачности */
+    opacity: .7;
+}
+
+.card_img {
+    width: 100%;
+    margin-bottom: 17px;
+    display: block;
+}
+.card_title{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #363062;
+}
+
+.card_description{
+    font-size: 14px;
+    color: #363062;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 20px;
+    color: #363062;
+    
+}
